@@ -7,7 +7,7 @@
 [![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
 [![SQL](https://img.shields.io/badge/SQL-Data_Analysis-4479A1?style=flat-square&logo=mysql&logoColor=white)](#)
 [![Power BI](https://img.shields.io/badge/Power_BI-Visualization-F2C811?style=flat-square&logo=powerbi&logoColor=black)](#)
-[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg?style=flat-square)](LICENSE)
+
 
 </div>
 
