@@ -1,6 +1,6 @@
 <div align="center">
 
-# 📊 Advanced Data Analytics Portfolio
+# 📊 Enterprise Data Insights
 
 **A collection of end-to-end data analytics projects showcasing SQL, Python, and Power BI.**
 
@@ -37,7 +37,7 @@ To explore these projects locally:
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/YourUsername/Advanced-Data-Analytics-Portfolio.git
+   git clone https://github.com/YourUsername/Enterprise-Data-Insights.git
    ```
 
 2. **Navigate into the project directories:**
